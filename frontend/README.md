@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Taranpreet Singh Saggu — Portfolio
 
-## Getting Started
+Personal portfolio built with Next.js 16, React 19, TypeScript, and Tailwind CSS 4. Professional content and project destinations match the supplied resume.
 
-First, run the development server:
+## Run locally
 
-```bash
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Validate and run production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```sh
+npm run lint
+npm run build
+npm start
+```
 
-## Learn More
+## Content and styling
 
-To learn more about Next.js, take a look at the following resources:
+- `app/portfolio-data.ts`: project descriptions, implementation details, destinations, and skill groups.
+- `app/page.tsx`: biography, experience, education, and contact details.
+- `app/globals.css`: shared container, responsive grids, spacing, and theme tokens.
+- `app/theme-toggle.tsx`: theme switching. The initial theme follows a saved preference or the system preference; storage is optional.
+- `app/layout.tsx`: page metadata and initialization before paint.
+- `public/Taranpreet-Singh-Saggu-Resume.pdf`: the downloadable resume. Replace this file to update every resume link.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The site includes keyboard-accessible project disclosures, skip navigation, visible focus states, and reduced-motion support. Contact actions use email and phone links; no form or email service is configured.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
+Deploy `portfolio/frontend` as the project root with the Next.js preset. Build command: `npm run build`. No environment variables are required. The canonical URL is https://thetaran.dev.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The local redesign does not change the deployed website until the deployment is published.
